@@ -1,0 +1,31 @@
+Data: 2021-2025 merged records, grouped split by player
+Labels: 1 = High Overall Performance, 0 = Low Overall Performance
+N = 1614 records, 601 unique players
+High 1100, Low 514
+Train 1103 / Test 511
+Train/Test player overlap: 0
+
+Test Accuracy: 0.9569
+Test ROC-AUC: 0.9950
+Train Accuracy: 1.0000
+Gap: 0.0431
+
+Confusion Matrix:
+[[153  10]
+ [ 12 336]]
+
+Classification Report:
+                              precision    recall  f1-score   support
+
+ Low Overall Performance (0)     0.9273    0.9387    0.9329       163
+High Overall Performance (1)     0.9711    0.9655    0.9683       348
+
+                    accuracy                         0.9569       511
+                   macro avg     0.9492    0.9521    0.9506       511
+                weighted avg     0.9571    0.9569    0.9570       511
+
+
+5-fold StratifiedGroupKFold:
+  accuracy: 0.9572 +/- 0.0120
+  roc_auc: 0.9939 +/- 0.0036
+  f1: 0.9682 +/- 0.0090
